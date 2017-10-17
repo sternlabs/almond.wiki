@@ -6,4 +6,4 @@
 - display interface + touch via socket (18bit rgb + i2c, (backlight via i2c?))
 - usb (e.g. camera)
 - wifi, murata/invensense cypress bcm module via sdio
-- fpga
+- fpga (ice40 open source)
