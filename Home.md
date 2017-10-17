@@ -5,5 +5,7 @@
 - embedded flash for os image (eMMC, 8GB - need to find distributors)
 - display interface + touch via socket (18bit rgb + i2c, (backlight via i2c?))
 - usb (e.g. camera)
-- wifi, murata/invensense cypress bcm module via sdio
+ - hub for internal use?
+- wifi
+ - [rtl8188 module](https://www.alibaba.com/product-detail/realtek-rtl8188eus-wifi-adapter-for-android_60135934020.html?spm=a2700.7724838.2017115.85.1dd75f166jI3P6)
 - fpga (ice40 open source)
