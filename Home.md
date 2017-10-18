@@ -1,5 +1,7 @@
 # Components
 - [imx6ull](https://www.nxp.com/products/microcontrollers-and-processors/arm-based-processors-and-mcus/i.mx-applications-processors/i.mx-6-processors/i.mx-6ull-single-core-processor-with-arm-cortex-a7-core:i.MX6ULL)
+  - [datasheet](https://www.nxp.com/docs/en/data-sheet/IMX6ULLCEC.pdf)
+  - [reference manual](https://www.nxp.com/docs/en/reference-manual/IMX6ULLRM.pdf)
 - RAM: DDR3, 512MB
   - 1 or 2 chips?
 - sd card for user data
