@@ -10,6 +10,7 @@
   - eMMC, 8GB - need to find distributors
 - display interface
   - optional, expose via socket (18bit rgb + i2c for touch, (backlight via i2c/pwm?))
+  - [info](https://www.embeddedartists.com/sites/default/files/docs/misc/iMX_Adding_Displays.pdf)
 - usb (e.g. camera)
   - hub for internal use?
 - wifi
