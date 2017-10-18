@@ -1,11 +1,15 @@
 # Components
 - [imx6ull](https://www.nxp.com/products/microcontrollers-and-processors/arm-based-processors-and-mcus/i.mx-applications-processors/i.mx-6-processors/i.mx-6ull-single-core-processor-with-arm-cortex-a7-core:i.MX6ULL)
-- 512MB RAM, 1 or 2 ddr3 chips?
-- sd card for user data (USDHC1, can perform manufacture mode boot)
-- embedded flash for os image (eMMC, 8GB - need to find distributors)
-- display interface + touch via socket (18bit rgb + i2c, (backlight via i2c?))
+- RAM: DDR3, 512MB
+  - 1 or 2 chips?
+- sd card for user data
+  - USDHC1, can perform manufacture mode boot
+- embedded flash for os image
+  - eMMC, 8GB - need to find distributors
+- display interface
+  - optional, expose via socket (18bit rgb + i2c for touch, (backlight via i2c/pwm?))
 - usb (e.g. camera)
- - hub for internal use?
+  - hub for internal use?
 - wifi
   - [rtl8188 module](https://www.alibaba.com/product-detail/realtek-rtl8188eus-wifi-adapter-for-android_60135934020.html?spm=a2700.7724838.2017115.85.1dd75f166jI3P6)
 - fpga: ice40 via icestorm/yosys
