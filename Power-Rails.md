@@ -5,3 +5,6 @@
 * NVCC_DRAM_2P5, driven directly from VDD_HIGH_CAP output
 * NVCC_DRAM 1.28V-1.45V (DDR3L)
   * current depends on memory used and activity
+* VDD_SOC_IN 1.375V-1.5V (900MHz), 500mA max
+  * 125mV above VDD_SOC_CAP and VDD_ARM_CAP
+* VDDA_ADC_3P3 3.0V-3.6V, 35mA max
