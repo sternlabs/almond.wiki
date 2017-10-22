@@ -13,7 +13,12 @@
 * VBUS 5V 500mA (min)
 
 # Summary
-* 5V 1000mA
+* 5V 1100mA
+  * 2x VUSB device 500mA
+  * 2x USB_OTGx_VBUS 50mA
 * 3.3V 210mA
+  * VDD_HIGH_IN 125mA + 50mA
+  * VDDA_ADC_3P3 35mA
 * 1.35V
-* 1.4V 400mA
+* 1.4V 500mA
+  * VDD_SOC_IN 500mA
