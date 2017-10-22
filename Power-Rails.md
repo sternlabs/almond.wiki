@@ -5,9 +5,13 @@
 * VDD_HIGH_IN 2.8V-3.6V, 125mA + 50mA on VDD_HIGH_CAP/NVCC_DRAM_2P5
 * VDDA_ADC_3P3 3.0V-3.6V, 35mA max
 * NVCC_DRAM 1.28V-1.45V (DDR3L)
-  * current depends on memory used and activity
+  * 50mA max? (current depends on memory used and activity)
 * VDD_SOC_IN 1.375V-1.5V (900MHz), 500mA max
   * 125mV above VDD_SOC_CAP and VDD_ARM_CAP
+
+# DDR3 memory
+* 1.283V-1.45V 275mA (DDR3L)
+* 1.425V-1.575V 275mA (DDR3)
 
 # USB peripherals
 * VBUS 5V 500mA (min)
@@ -19,6 +23,8 @@
 * 3.3V 210mA
   * VDD_HIGH_IN 125mA + 50mA
   * VDDA_ADC_3P3 35mA
-* 1.35V
+* 1.35V/1.5V 325mA?
+  * DDR3 275mA
+  * NVCC_DRAM 50mA max?
 * 1.4V 500mA
   * VDD_SOC_IN 500mA
