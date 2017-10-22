@@ -13,6 +13,10 @@
 * 1.283V-1.45V 275mA (DDR3L)
 * 1.425V-1.575V 275mA (DDR3L in DDR3 mode)
 
+# eMMC
+* VCC 2.7V–3.6V 60mA
+* VCCQ 1.65V–1.95V or 2.7V–3.6V (not in HS200 mode) 60mA
+
 # USB peripherals
 * VBUS 5V 500mA (min)
 
@@ -20,9 +24,12 @@
 * 5V 1100mA
   * 2x VUSB device 500mA
   * 2x USB_OTGx_VBUS 50mA
-* 3.3V 210mA
+* 3.3V 270mA
   * VDD_HIGH_IN 125mA + 50mA
   * VDDA_ADC_3P3 35mA
+  * eMMC VCC 60mA
+* 1.8V 60mA
+  * eMMC VCCQ (low voltage mode) 60mA
 * 1.35V/1.5V 325mA?
   * DDR3 275mA
   * NVCC_DRAM 50mA max?
