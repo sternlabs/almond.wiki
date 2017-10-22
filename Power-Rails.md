@@ -1,6 +1,7 @@
 # i.MX6ULL
 * VDD_SNVS_IN 2.4V-3.6V, 500uA max
-  *  RTC battery back up, max 0.3V below VDD_HIGH_IN (schottky from HIGH)
+  * RTC battery back up, max 0.3V below VDD_HIGH_IN (schottky from HIGH)
 * VDD_HIGH_IN 2.8V-3.6V, 125mA + LDO_2P5 draw
 * NVCC_DRAM_2P5, driven directly from VDD_HIGH_CAP output
-* NVCC_DRAM 1.28V-1.45V (DDR3L), current depends on memory used and activity
+* NVCC_DRAM 1.28V-1.45V (DDR3L)
+  * current depends on memory used and activity
