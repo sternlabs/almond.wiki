@@ -11,7 +11,7 @@
 
 # DDR3 memory
 * 1.283V-1.45V 275mA (DDR3L)
-* 1.425V-1.575V 275mA (DDR3)
+* 1.425V-1.575V 275mA (DDR3L in DDR3 mode)
 
 # USB peripherals
 * VBUS 5V 500mA (min)
