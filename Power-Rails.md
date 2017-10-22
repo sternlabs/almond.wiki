@@ -2,7 +2,7 @@
 * USB_OTG1_VBUS, USB_OTG2_VBUS 4.4V-5.5V, 50mA max (each)
 * VDD_SNVS_IN 2.4V-3.6V, 500uA max
   * RTC battery back up, max 0.3V below VDD_HIGH_IN (schottky from VDD_HIGH_IN)
-* VDD_HIGH_IN 2.8V-3.6V, 125mA + 50mA on LDO_2P5
+* VDD_HIGH_IN 2.8V-3.6V, 125mA + 50mA on VDD_HIGH_CAP/NVCC_DRAM_2P5
 * VDDA_ADC_3P3 3.0V-3.6V, 35mA max
 * NVCC_DRAM 1.28V-1.45V (DDR3L)
   * current depends on memory used and activity
@@ -11,3 +11,9 @@
 
 # USB peripherals
 * VBUS 5V 500mA (min)
+
+# Summary
+* 5V 1000mA
+* 3.3V 210mA
+* 1.35V
+* 1.4V 400mA
