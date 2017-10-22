@@ -28,7 +28,7 @@
   * VDD_HIGH_IN 125mA + 50mA
   * VDDA_ADC_3P3 35mA
   * eMMC VCC 60mA
-* 1.8V 60mA
+* 1.8V 75mA
   * eMMC VCCQ (low voltage mode) 60mA + 15mA iMX6 IO
 * 1.35V/1.5V 325mA?
   * DDR3 275mA
