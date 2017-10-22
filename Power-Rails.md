@@ -28,3 +28,6 @@
   * NVCC_DRAM 50mA max?
 * 1.4V 500mA
   * VDD_SOC_IN 500mA
+
+# Solution
+* http://ww1.microchip.com/downloads/en/DeviceDoc/MIC23450.pdf
