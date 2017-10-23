@@ -24,8 +24,8 @@
 * VCCIO 1.71V-3.46V 9mA peak
 * VCC_SPI 1.71V-3.46V
 
-# RTL8188EUV
-* VCC 3.3V 250mA max
+# RTL8188EUS
+* VCC 3.3V 150mA / 250mA max (data unclear)
 
 # USB peripherals
 * VBUS 5V 500mA (min)
