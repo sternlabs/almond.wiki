@@ -34,10 +34,11 @@
 * 5V 1100mA
   * 2x VUSB device 500mA
   * 2x USB_OTGx_VBUS 50mA
-* 3.3V 270mA
+* 3.3V 520mA
   * VDD_HIGH_IN 125mA + 50mA
   * VDDA_ADC_3P3 35mA
   * eMMC VCC 60mA
+  * RTL8188EUS 250mA
 * 1.8V 75mA
   * eMMC VCCQ (low voltage mode) 60mA + 15mA iMX6 IO
 * 1.35V/1.5V 325mA?
@@ -45,6 +46,8 @@
   * NVCC_DRAM 50mA max?
 * 1.4V 500mA
   * VDD_SOC_IN 500mA
+* 1.2V 31mA
+  * ice40 VCC 23mA, VCCPLL 8mA
 
 # Solution
 * http://ww1.microchip.com/downloads/en/DeviceDoc/MIC23450.pdf
