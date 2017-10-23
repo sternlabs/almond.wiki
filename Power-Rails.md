@@ -17,6 +17,13 @@
 * VCC 2.7V–3.6V 60mA
 * VCCQ 1.65V–1.95V or 2.7V–3.6V (not in HS200 mode) 60mA
 
+# ice40
+* VCC 1.14V-1.26V 23mA peak
+* VPP_2V5 1.71V-3.46V 5mA peak
+* VCCPLL 1.14V-1.26V 7mA peak
+* VCCIO 1.71V-3.46V 7mA peak
+* VCC_SPI 1.71V-3.46V
+
 # USB peripherals
 * VBUS 5V 500mA (min)
 
