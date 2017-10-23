@@ -19,9 +19,9 @@
 
 # ice40
 * VCC 1.14V-1.26V 23mA peak
-* VPP_2V5 1.71V-3.46V 5mA peak
-* VCCPLL 1.14V-1.26V 7mA peak
-* VCCIO 1.71V-3.46V 7mA peak
+* VPP_2V5 1.71V-3.46V 8mA peak
+* VCCPLL 1.14V-1.26V 8mA peak
+* VCCIO 1.71V-3.46V 9mA peak
 * VCC_SPI 1.71V-3.46V
 
 # USB peripherals
