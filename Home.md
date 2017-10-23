@@ -11,6 +11,7 @@
   - optional, expose via socket (18bit rgb + i2c for touch, (backlight via i2c/pwm?))
   - [info](https://www.embeddedartists.com/sites/default/files/docs/misc/iMX_Adding_Displays.pdf)
 - usb (e.g. camera)
+  - wifi on board via USB
   - hub for internal use?
 - wifi
   - [rtl8188 module](https://www.alibaba.com/product-detail/realtek-rtl8188eus-wifi-adapter-for-android_60135934020.html?spm=a2700.7724838.2017115.85.1dd75f166jI3P6)
