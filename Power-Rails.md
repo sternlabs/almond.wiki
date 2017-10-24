@@ -50,4 +50,8 @@
   * ice40 VCC 23mA, VCCPLL 8mA
 
 # Solution
-* http://ww1.microchip.com/downloads/en/DeviceDoc/MIC23450.pdf
+* http://www.ti.com/lit/ds/symlink/lm26480.pdf
+* 3.3V buck
+* 1.4V buck (DDR + SoC)
+* 1.8V LDO
+* 1.2V LDO
