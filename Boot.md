@@ -1,1 +1,2 @@
+- [Freescale Community BSP](https://freescale.github.io/#documentation) (based on Yocto)
 - [i.MX BSP Porting Guide](http://icaredbd.com:8079/reading/fls/fsl-yocto-L4.1.15_2.0.0-ga/doc/i.MX_BSP_Porting_Guide.pdf)
