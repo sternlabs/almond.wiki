@@ -33,7 +33,20 @@ pin|role
 
 
 ## USB (2x/3x)
-* standard 5/9-pin motherboard 0.1" header format
+- standard 5/9-pin motherboard 0.1" header format
+
+pin|role
+---|----
+1|VBUS1
+2|VBUS2
+3|DM1
+4|DM2
+5|DP1
+6|DP2
+7|GND1
+8|GND2
+9|(key)
+10|shield
 
 ## Ethernet
 * R+, R-, T+, T-
