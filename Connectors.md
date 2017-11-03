@@ -1,5 +1,7 @@
 # Peripherals
-## EXT1 RAMPS: 0.1" 10 pin
+## EXT1 RAMPS
+- 0.1" 10 pin
+
 pin|role
 ---|----
 1|beeper
@@ -13,7 +15,9 @@ pin|role
 9|GND
 10|VCC
   
-## EXT2 RAMPS: 0.1" 10 pin
+## EXT2 RAMPS
+- 0.1" 10 pin
+
 pin|role
 ---|----
 1|SD MISO
@@ -28,8 +32,8 @@ pin|role
 10|KILL (?)
 
 
-## 2x/3x USB
-* standard 5/9-pin motherboard header format
+## USB (2x/3x)
+* standard 5/9-pin motherboard 0.1" header format
 
 ## Ethernet
 * R+, R-, T+, T-
