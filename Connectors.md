@@ -1,0 +1,46 @@
+# Peripherals
+## EXT1 RAMPS: 0.1" 10 pin
+pin|role
+---|----
+1|beeper
+2|encoder button (to gnd)
+3|LCDE, SPI LCD DATA
+4|LCDRS, SPI LCD CS
+5|LCD4, SPI LCD SCK
+6|LCD5
+7|LCD6
+8|LCD7
+9|GND
+10|VCC
+  
+## EXT2 RAMPS: 0.1" 10 pin
+pin|role
+---|----
+1|SD MISO
+2|SD SCK
+3|encoder2 (to gnd)
+4|SD CS
+5|encoder1 (to gnd)
+6|SD MOSI
+7|SD socket card detect
+8|RESET (to gnd)
+9|GND
+10|KILL (?)
+
+
+## 2x/3x USB
+* standard 5/9-pin motherboard header format
+
+## Ethernet
+* R+, R-, T+, T-
+* 2x LED
+* VCC, GND
+* RJ45 connector?  sata? something else?
+
+## LCD + touch
+* FFC?
+
+## Power in (5V-24V)
+
+# Driver boards
+define format & number
