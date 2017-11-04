@@ -60,4 +60,9 @@ pin|role
 ## Power in (5V-24V)
 
 # Driver boards
-define format & number
+### Stepper board idea
+- I2C/UART (shared)
+- RESET/STEP/DIR
+- ENDSTOPS (2)
+- GND/VCC (3.3V)
+- SYSTEM VCC (e.g 24V)
