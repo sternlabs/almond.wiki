@@ -65,4 +65,5 @@ pin|role
 - RESET/STEP/DIR
 - ENDSTOPS (2)
 - GND/VCC (3.3V)
-- SYSTEM VCC (e.g 24V)
+- SYSTEM VCC (e.g. 24V)
+- onboard uC
