@@ -16,7 +16,10 @@
 - wifi
   - [rtl8188 module](https://www.alibaba.com/product-detail/realtek-rtl8188eus-wifi-adapter-for-android_60135934020.html?spm=a2700.7724838.2017115.85.1dd75f166jI3P6)
 - fpga: ice40 via icestorm/yosys
+  - **I2C**
+  - 8 generic GPIO
   - [**SPI**] [configuration via spi](https://www.latticesemi.com/~/media/LatticeSemi/Documents/ApplicationNotes/IK/iCE40ProgrammingandConfiguration.pdf?document_id=46502)
+  - The fancy auto SPI
   - communication via linux userland SPIdev
 - Reprap LCD controller
   - [**SPI**] for SD card reader
