@@ -26,3 +26,4 @@
   - We can bitbang SPI for the fancy 128 display
 - LCD + touch
   - NVCC_LCD pins
+- hard/soft power on, hard/soft power off
