@@ -27,3 +27,6 @@
 - LCD + touch
   - NVCC_LCD pins
 - hard/soft power on, hard/soft power off
+
+# Related
+- https://github.com/KevinOConnor/klipper
