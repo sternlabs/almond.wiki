@@ -30,6 +30,10 @@
 # USB peripherals
 * VBUS 5V 500mA (min)
 
+# External SD
+* typically 3.3V
+* optionally 1.8V
+
 # Summary
 * 5V 1100mA
   * 2x VUSB device 500mA
