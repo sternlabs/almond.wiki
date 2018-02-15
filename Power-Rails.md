@@ -55,6 +55,7 @@
 
 # Solution
 * http://www.ti.com/lit/ds/symlink/lm26480.pdf
+* http://www.ti.com/lit/ds/symlink/lp3907.pdf
 * 3.3V buck
 * 1.4V buck (DDR + SoC)
 * 1.8V LDO
