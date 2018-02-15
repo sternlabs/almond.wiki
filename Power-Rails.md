@@ -31,8 +31,8 @@
 * VBUS 5V 500mA (min)
 
 # External SD
-* typically 3.3V
-* optionally 1.8V
+* power supply 3.3V 400mA max
+* optionally 1.8V signalling
 
 # Summary
 * 5V 1100mA
