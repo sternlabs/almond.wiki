@@ -35,6 +35,7 @@
 * optionally 1.8V signalling
 
 # Summary
+* 12V-24V power in, ideally 5V (USB) in for reduced operation (development)
 * 5V 1100mA
   * 2x VUSB device 500mA
   * 2x USB_OTGx_VBUS 50mA
