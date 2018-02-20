@@ -58,9 +58,6 @@
   * ice40 VCC 23mA, VCCPLL 8mA
 
 # Solution
-* http://www.ti.com/lit/ds/symlink/lm26480.pdf
-* http://www.ti.com/lit/ds/symlink/lp3907.pdf
-* 3.3V buck
-* 1.4V buck (DDR + SoC)
-* 1.8V LDO
-* 1.2V LDO
+* 12/24V -> 5V http://rohmfs.rohm.com/en/products/databook/datasheet/ic/power/switching_regulator/bd9e302efj-e.pdf
+* 5V -> {3.3V, 1.4V, 1.35V} https://www.diodes.com/assets/Datasheets/AP3402.pdf
+* 3.3V -> {1.8V, 1.2V} http://ww1.microchip.com/downloads/en/DeviceDoc/mic5365.pdf
