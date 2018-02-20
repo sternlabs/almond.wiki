@@ -39,12 +39,13 @@
 * 5V 1100mA
   * 2x VUSB device 500mA
   * 2x USB_OTGx_VBUS 50mA
-* 3.3V 920mA
+* 3.3V 1320mA
   * VDD_HIGH_IN 125mA + 50mA
   * VDDA_ADC_3P3 35mA
   * eMMC VCC 60mA
   * RTL8188EUS 250mA
   * SD 400mA
+  * 8x module@50mA 400mA
 * 1.8V 75mA
   * eMMC VCCQ (low voltage mode) 60mA + 15mA iMX6 IO
   * optional SD IO
