@@ -58,6 +58,6 @@
   * ice40 VCC 23mA, VCCPLL 8mA
 
 # Solution
-* 12/24V -> 5V http://rohmfs.rohm.com/en/products/databook/datasheet/ic/power/switching_regulator/bd9e302efj-e.pdf
+* 12/24V -> 5V http://rohmfs.rohm.com/en/products/databook/datasheet/ic/power/switching_regulator/bd9e302efj-e.pdf or http://www.richtek.com/assets/product_file/RT8299/DS8299-04.pdf
 * 5V -> {3.3V, 1.4V, 1.35V} https://www.diodes.com/assets/Datasheets/AP3402.pdf
 * 3.3V -> {1.8V, 1.2V} http://ww1.microchip.com/downloads/en/DeviceDoc/mic5365.pdf
