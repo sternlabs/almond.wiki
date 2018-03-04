@@ -22,3 +22,6 @@ Modules provide the business end of the controller.  Being separate, they allow 
 - 1 power MOSFET (for heater); Smoothie uses 12.5A for bed, 4A for hotend.  Reported: 22A@12V for mk2a bed
 - 1 analog (thermistor) input
 - 1 (2?) medium power MOSFET (for fan control)
+
+# Smoothieboard extension boards
+https://docs.google.com/document/d/144EbmhN6z-J2V_Zw7GfJpZrfD-B0dC3cuea9oWPgxNM/
