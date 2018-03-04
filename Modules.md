@@ -23,5 +23,8 @@ Modules provide the business end of the controller.  Being separate, they allow 
 - 1 analog (thermistor) input
 - 1 (2?) medium power MOSFET (for fan control)
 
-# Smoothieboard extension boards
+# Smoothieboard
+## Extension boards
 https://docs.google.com/document/d/144EbmhN6z-J2V_Zw7GfJpZrfD-B0dC3cuea9oWPgxNM/
+## Infinite extruders
+https://docs.google.com/document/d/1yJnCG1fGhp64-zeYBpuORSVDRx_d7kL48Qw4BJoBYs4
