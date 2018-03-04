@@ -7,4 +7,4 @@ Modules provide the business end of the controller.  Being separate, they allow 
 ## MOSFET (PWM)
 - 1 power MOSFET (for heater)
 - 1 analog (thermistor) input
-- 1 medium power MOSFET (for fan control)
+- 1 (2?) medium power MOSFET (for fan control)
