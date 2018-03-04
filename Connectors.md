@@ -60,4 +60,4 @@ pin|role
 ## Power in (5V-24V)
 
 # Modules
-See [Modules]
+See [[Modules]]
