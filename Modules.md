@@ -19,6 +19,6 @@ Modules provide the business end of the controller.  Being separate, they allow 
 - 2 endstops
 
 ## MOSFET (PWM)
-- 1 power MOSFET (for heater)
+- 1 power MOSFET (for heater); Smoothie uses 12.5A for bed, 4A for hotend.  Reported: 22A@12V for mk2a bed
 - 1 analog (thermistor) input
 - 1 (2?) medium power MOSFET (for fan control)
