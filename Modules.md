@@ -1,6 +1,6 @@
 Modules provide the business end of the controller.  Being separate, they allow for extensibility.
 
-# Connection
+# Physical specification
 
 ### Example for stepper board
 - I2C/UART (shared)
