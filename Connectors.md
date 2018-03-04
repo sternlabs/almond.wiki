@@ -58,6 +58,7 @@ pin|role
 * FFC?
 
 ## Power in (5V-24V)
+- sense terminal overheating when connection is bad?
 
 # Modules
 See [[Modules]]
