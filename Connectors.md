@@ -59,7 +59,7 @@ pin|role
 
 ## Power in (5V-24V)
 
-# Driver boards
+# Modules
 ### Stepper board idea
 - I2C/UART (shared)
 - RESET/STEP/DIR
