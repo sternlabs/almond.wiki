@@ -32,3 +32,4 @@
 
 # Related
 - https://github.com/KevinOConnor/klipper
+- https://docs.google.com/document/d/1EMzec2ZNWmZq3eGQvJiSWeQzw9aQT_vpWbVo4W8vtfs
