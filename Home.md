@@ -15,7 +15,6 @@
   - hub for internal use?
 - wifi
   - [rtl8188 module](https://www.alibaba.com/product-detail/realtek-rtl8188eus-wifi-adapter-for-android_60135934020.html?spm=a2700.7724838.2017115.85.1dd75f166jI3P6)
-
 - Ethernet
   - May expose ethernet peripheral for ethernet plug in module if desired.
 - fpga: [ice40](https://www.digikey.com/product-detail/en/lattice-semiconductor-corporation/ICE40HX1K-CB132/220-1566-ND/3083576) via [icestorm](http://www.clifford.at/icestorm/) + [yosys](http://www.clifford.at/yosys/) + [arachne-pnr](https://github.com/cseed/arachne-pnr)
