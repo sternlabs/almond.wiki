@@ -5,15 +5,18 @@ Modules provide the business end of the controller.  Being separate, they allow 
 - standard 2.54mm headers have 3A current rating
 - each module should probably have its own current sense circuit for status reporting
 
-### Example for stepper board
+## Example for stepper board
 - I2C/UART (shared)
 - RESET/STEP/DIR
 - ENDSTOPS (2)
 - GND/VCC (3.3V)
 - SYSTEM VCC (e.g. 24V)
 - onboard uC
+
+### Connector
 - [BergStak](https://cdn.amphenol-icc.com/media/wysiwyg/files/documentation/datasheet/boardwiretoboard/bwb_bergstak_05mm_mezzanine.pdf) 2x05 connector for signals
 - BergStak 2x05 connector for power (limit to 12V?) (at 90 degree to prevent rotated insertion), maybe another 2x05 for additional current
+- 2.54mm pitch likely cheaper & can carry more current (3A per pin vs 0.5A)
 
 # Types
 
