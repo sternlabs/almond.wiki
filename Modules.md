@@ -6,11 +6,13 @@ Modules provide the business end of the controller.  Being separate, they allow 
 - each module should probably have its own current sense circuit for status reporting
 - note that some devices need 5V supply (TMC2100)
 
-## Example for stepper board
-- I2C/UART (shared)
+## Stepper board interfaces
 - RESET/STEP/DIR
 - ENDSTOPS (2)
 - GND/VCC (3.3V)
+- Trinamic: configuration via UART or SPI (TMS2660)
+- Motor current set via V_REF; should be settable via DAC (I2C?)
+
 - SYSTEM VCC (e.g. 24V)
 - onboard uC
 
