@@ -21,7 +21,7 @@ Modules provide the business end of the controller.  Being separate, they allow 
 - ENDSTOPS (2)
 - GND/VCC (3.3V)
 - Trinamic: configuration via UART or SPI (TMS2660)
-- Motor current set via V_REF; should be settable via DAC (I2C?)
+- Motor current set via V_REF; should be settable via DAC (I2C? MCP4706A0 or DAC5571)
 
 ## MOSFET (PWM)
 - 1 power MOSFET (for heater); Smoothie uses 12.5A for bed, 4A for hotend.  Reported: 22A@12V for mk2a bed
