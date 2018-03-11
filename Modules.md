@@ -6,14 +6,7 @@ Modules provide the business end of the controller.  Being separate, they allow 
 - each module should probably have its own current sense circuit for status reporting
 - note that some devices need 5V supply (TMC2100)
 
-## Stepper board interfaces
-- RESET/STEP/DIR
-- ENDSTOPS (2)
-- GND/VCC (3.3V)
-- Trinamic: configuration via UART or SPI (TMS2660)
-- Motor current set via V_REF; should be settable via DAC (I2C?)
-
-### Connector
+## Connector
 - 2.54mm pitch header is cheap & can carry plenty current; option for using ribbon cables to relocate module
 - Mini PCI-E / M.2(NGFF) looks more "professional"; needs mounting hardware
 
@@ -22,6 +15,13 @@ Modules provide the business end of the controller.  Being separate, they allow 
 ## Stepper
 - 1 stepper driver (= 1 stepper motor)
 - 2 endstops
+
+### Signals
+- RESET/STEP/DIR
+- ENDSTOPS (2)
+- GND/VCC (3.3V)
+- Trinamic: configuration via UART or SPI (TMS2660)
+- Motor current set via V_REF; should be settable via DAC (I2C?)
 
 ## MOSFET (PWM)
 - 1 power MOSFET (for heater); Smoothie uses 12.5A for bed, 4A for hotend.  Reported: 22A@12V for mk2a bed
