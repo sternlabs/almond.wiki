@@ -13,9 +13,6 @@ Modules provide the business end of the controller.  Being separate, they allow 
 - Trinamic: configuration via UART or SPI (TMS2660)
 - Motor current set via V_REF; should be settable via DAC (I2C?)
 
-- SYSTEM VCC (e.g. 24V)
-- onboard uC
-
 ### Connector
 - [BergStak](https://cdn.amphenol-icc.com/media/wysiwyg/files/documentation/datasheet/boardwiretoboard/bwb_bergstak_05mm_mezzanine.pdf) 2x05 connector for signals
 - BergStak 2x05 connector for power (limit to 12V?) (at 90 degree to prevent rotated insertion), maybe another 2x05 for additional current
