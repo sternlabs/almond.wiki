@@ -10,6 +10,12 @@ Modules provide the business end of the controller.  Being separate, they allow 
 - 2.54mm pitch header is cheap & can carry plenty current; option for using ribbon cables to relocate module
 - Mini PCI-E / M.2(NGFF) looks more "professional"; needs mounting hardware
 
+## Signals
+10 signal pins available from FPGA
+- 3.3V
+- 5V
+- reset, pulled up on module (3k) to 3.3V from 3.3V rail on same connector, also used as presence detect.  pulled low on system reset (74LVC1G07, NL17SZ07), goes low when system power (3.3V) fails.
+
 # Types
 
 ## Stepper
