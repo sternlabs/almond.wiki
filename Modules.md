@@ -14,7 +14,7 @@ Modules provide the business end of the controller.  Being separate, they allow 
 10 signal pins available from FPGA
 - 3.3V
 - 5V
-- reset, pulled up on module (3k) to 3.3V from 3.3V rail on same connector, also used as presence detect.  pulled low on system reset (74LVC1G07, NL17SZ07), goes low when system power (3.3V) fails.
+- reset, pulled up on module (3k) to 3.3V from 3.3V rail on same connector, also used as presence detect.  pulled low on system reset (74LVC1G07, NL17SZ07), goes low when system power (3.3V) fails.  Optionally have 1wire eeprom on this pin to auto-configure on power up.
 
 # Types
 
