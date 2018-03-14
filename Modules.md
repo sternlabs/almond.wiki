@@ -3,7 +3,7 @@ Modules provide the business end of the controller.  Being separate, they allow 
 # Physical specification
 
 - standard 2.54mm headers have 3A current rating
-- each module should probably have its own current sense circuit for status reporting (MUX509IDR + current sense amp)
+- each module should probably have its own current sense circuit for status reporting (MUX509IDR? + current sense amp TS94033?)
 - note that some devices need 5V supply (TMC2100)
 
 ## Connector
