@@ -34,6 +34,17 @@ Modules provide the business end of the controller.  Being separate, they allow 
 - 1 analog (thermistor) input
 - 1 (2?) medium power MOSFET (for fan control)
 
+# Extension bus
+This is a low speed bus for non time-critical periphery.  Think LED illumination, accelerometers, strain gauges, maybe tool changers, bed leveling steppers...
+
+## Signals
+- 12/24V
+- 3.3V
+- GND
+- I2C
+- reset
+- IRQ
+
 # Smoothieboard
 ## Extension boards
 https://docs.google.com/document/d/144EbmhN6z-J2V_Zw7GfJpZrfD-B0dC3cuea9oWPgxNM/
